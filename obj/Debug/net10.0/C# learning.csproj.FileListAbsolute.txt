@@ -1,0 +1,14 @@
+D:\C# learning\bin\Debug\net10.0\C# learning.exe
+D:\C# learning\bin\Debug\net10.0\C# learning.deps.json
+D:\C# learning\bin\Debug\net10.0\C# learning.runtimeconfig.json
+D:\C# learning\bin\Debug\net10.0\C# learning.dll
+D:\C# learning\bin\Debug\net10.0\C# learning.pdb
+D:\C# learning\obj\Debug\net10.0\C# learning.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# learning\obj\Debug\net10.0\C# learning.AssemblyInfoInputs.cache
+D:\C# learning\obj\Debug\net10.0\C# learning.AssemblyInfo.cs
+D:\C# learning\obj\Debug\net10.0\C# learning.csproj.CoreCompileInputs.cache
+D:\C# learning\obj\Debug\net10.0\C# learning.dll
+D:\C# learning\obj\Debug\net10.0\refint\C# learning.dll
+D:\C# learning\obj\Debug\net10.0\C# learning.pdb
+D:\C# learning\obj\Debug\net10.0\C# learning.genruntimeconfig.cache
+D:\C# learning\obj\Debug\net10.0\ref\C# learning.dll
